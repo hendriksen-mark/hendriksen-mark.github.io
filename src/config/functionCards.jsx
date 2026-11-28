@@ -1,8 +1,6 @@
 import {
   FaCalendarAlt,
   FaCog,
-  FaMicrochip,
-  FaThermometerHalf,
   FaWifi,
   FaReact,
 } from '@markhhh/react-icons/fa';
@@ -21,6 +19,7 @@ import { GiHexagonalNut } from '@markhhh/react-icons/gi';
 import { PiMonitorDuotone, PiSpeedometerFill } from '@markhhh/react-icons/pi';
 import { IoIosSpeedometer } from '@markhhh/react-icons/io';
 import { ShDiyhueDark, ShSureFinanceDark } from '@markhhh/react-icons/sh';
+import { RiOmega } from '@markhhh/react-icons/ri';
 
 /**
  * Single source of truth for all home-page function cards.
@@ -53,16 +52,10 @@ export const FUNCTION_CARDS = [
     descriptionKey: 'threadCalculatorDescription',
   },
   {
-    id: 'resistor-calculator',
-    icon: <FaMicrochip />,
-    titleKey: 'resistorCalculatorTitle',
-    descriptionKey: 'resistorCalculatorDescription',
-  },
-  {
-    id: 'steinhart-hart-calculator',
-    icon: <FaThermometerHalf />,
-    titleKey: 'ntcCalculatorTitle',
-    descriptionKey: 'ntcCalculatorDescription',
+    id: 'ohms-law-calculator',
+    icon: <RiOmega />,
+    titleKey: 'ohmsLawCalculatorTitle',
+    descriptionKey: 'ohmsLawCalculatorDescription',
   },
   {
     id: 'sure',

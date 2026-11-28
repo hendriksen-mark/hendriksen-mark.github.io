@@ -1,15 +1,15 @@
 import { useMemo, useState } from 'react';
 import { FaMicrochip } from '@markhhh/react-icons/fa';
-import AnimatedButton from '../components/AnimatedButton/AnimatedButton';
-import PageHeader from '../components/PageHeader/PageHeader';
-import PageContainer from '../components/PageContainer/PageContainer';
-import { versions } from '../config/versions';
-import PageSection from '../components/PageSection/PageSection';
-import StyledSelect from '../components/StyledSelect/StyledSelect';
-import StyledInput from '../components/StyledInput/StyledInput';
-import { useLanguage } from '../contexts/LanguageContext';
-import translations from '../Translation/Translations';
-import './ResistorCalculator.scss';
+import AnimatedButton from '../../components/AnimatedButton/AnimatedButton';
+import PageHeader from '../../components/PageHeader/PageHeader';
+import PageContainer from '../../components/PageContainer/PageContainer';
+import { versions } from '../../config/versions';
+import PageSection from '../../components/PageSection/PageSection';
+import StyledSelect from '../../components/StyledSelect/StyledSelect';
+import StyledInput from '../../components/StyledInput/StyledInput';
+import { useLanguage } from '../../contexts/LanguageContext';
+import translations from '../../Translation/Translations';
+import './VoltageRegulatorCalculator.scss';
 
 const REGULATOR_SPECS = {
   LMR16006: { vfb: 0.765, name: 'LMR16006' },
@@ -206,10 +206,7 @@ function buildTypeMap(useSmd, useTh, customValues) {
   return map;
 }
 
-function ResistorCalculator({ onBackToHome }) {
-  const { language } = useLanguage();
-  const t = translations[language] || translations.en;
-
+export function VoltageRegulatorCalculatorPanel({ t }) {
   const [regulator, setRegulator] = useState('MP1482');
   const [customVfb, setCustomVfb] = useState(0.8);
   const [targetVout, setTargetVout] = useState(3.3);
@@ -362,21 +359,7 @@ function ResistorCalculator({ onBackToHome }) {
   };
 
   return (
-    <PageContainer
-      className="resistor-calculator"
-      version={versions.resistorCalculator}
-    >
-      <PageHeader
-        onBackToHome={onBackToHome}
-        title={
-          <>
-            <FaMicrochip /> {t.resistorCalculatorTitle}
-          </>
-        }
-        description={t.resistorCalculatorDescription}
-        languageSelectorVariant="calculator-resistor"
-      />
-
+    <>
       <PageSection title={t.inputParameters}>
         <div className="resistor-calculator__inputs">
           <StyledSelect
@@ -722,6 +705,30 @@ function ResistorCalculator({ onBackToHome }) {
           </div>
         </div>
       )}
+    </>
+  );
+}
+
+function ResistorCalculator({ onBackToHome }) {
+  const { language } = useLanguage();
+  const t = translations[language] || translations.en;
+
+  return (
+    <PageContainer
+      className="resistor-calculator"
+      version={versions.resistorCalculator}
+    >
+      <PageHeader
+        onBackToHome={onBackToHome}
+        title={
+          <>
+            <FaMicrochip /> {t.voltageRegulatorTabTitle}
+          </>
+        }
+        description={t.voltageRegulatorDescription}
+        languageSelectorVariant="calculator-resistor"
+      />
+      <VoltageRegulatorCalculatorPanel t={t} />
     </PageContainer>
   );
 }

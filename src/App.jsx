@@ -11,10 +11,13 @@ const ThreadCalculator = lazy(
   () => import('./ThreadCalculator/ThreadCalculator'),
 );
 const ResistorCalculator = lazy(
-  () => import('./ResistorCalculator/ResistorCalculator'),
+  () => import('./OhmsLawCalculator/calculators/VoltageRegulatorCalculator'),
 );
 const SteinhartHartCalculator = lazy(
-  () => import('./SteinhartHartCalculator/SteinhartHartCalculator'),
+  () => import('./OhmsLawCalculator/calculators/SteinhartHartCalculator'),
+);
+const OhmsLawCalculator = lazy(
+  () => import('./OhmsLawCalculator/OhmsLawCalculator'),
 );
 
 function AppContent() {
@@ -87,6 +90,8 @@ function AppContent() {
         return <ResistorCalculator onBackToHome={handleBackToHome} />;
       case 'steinhart-hart-calculator':
         return <SteinhartHartCalculator onBackToHome={handleBackToHome} />;
+      case 'ohms-law-calculator':
+        return <OhmsLawCalculator onBackToHome={handleBackToHome} />;
       default:
         return <Home onNavigate={handleNavigate} />;
     }

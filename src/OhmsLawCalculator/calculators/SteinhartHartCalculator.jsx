@@ -1,14 +1,14 @@
 import { useState, useMemo } from 'react';
 import { FaThermometerHalf, FaCog, FaListAlt } from '@markhhh/react-icons/fa';
-import AnimatedButton from '../components/AnimatedButton/AnimatedButton';
-import PageHeader from '../components/PageHeader/PageHeader';
-import PageContainer from '../components/PageContainer/PageContainer';
-import { versions } from '../config/versions';
-import PageSection from '../components/PageSection/PageSection';
-import StyledSelect from '../components/StyledSelect/StyledSelect';
-import StyledInput from '../components/StyledInput/StyledInput';
-import { useLanguage } from '../contexts/LanguageContext';
-import translations from '../Translation/Translations';
+import AnimatedButton from '../../components/AnimatedButton/AnimatedButton';
+import PageHeader from '../../components/PageHeader/PageHeader';
+import PageContainer from '../../components/PageContainer/PageContainer';
+import { versions } from '../../config/versions';
+import PageSection from '../../components/PageSection/PageSection';
+import StyledSelect from '../../components/StyledSelect/StyledSelect';
+import StyledInput from '../../components/StyledInput/StyledInput';
+import { useLanguage } from '../../contexts/LanguageContext';
+import translations from '../../Translation/Translations';
 import './SteinhartHartCalculator.scss';
 
 // ── Presets ────────────────────────────────────────────────────────────────────
@@ -159,10 +159,7 @@ function solveSteinhartHart(measurements) {
 }
 
 // ── Component ──────────────────────────────────────────────────────────────────
-export default function SteinhartHartCalculator({ onBackToHome }) {
-  const { language } = useLanguage();
-  const t = translations[language] || translations.en;
-
+export function SteinhartHartCalculatorPanel({ t }) {
   // ── State ──────────────────────────────────────────────────────────────────
   const [preset, setPreset] = useState('10k_b3950');
   const [model, setModel] = useState('beta');
@@ -482,22 +479,7 @@ export default function SteinhartHartCalculator({ onBackToHome }) {
 
   // ── Render ─────────────────────────────────────────────────────────────────
   return (
-    <PageContainer
-      className="steinhart-calculator"
-      version={versions.steinhartHartCalculator}
-    >
-      {/* Header */}
-      <PageHeader
-        onBackToHome={onBackToHome}
-        title={
-          <>
-            <FaThermometerHalf /> {t.ntcTitle}
-          </>
-        }
-        description={t.ntcSubtitle}
-        languageSelectorVariant="calculator-steinhart"
-      />
-
+    <>
       {/* NTC Configuration */}
       <PageSection title={t.ntcConfiguration}>
         <div className="steinhart-calculator__inputs">
@@ -645,12 +627,12 @@ export default function SteinhartHartCalculator({ onBackToHome }) {
         )}
 
         {model === 'beta' && (
-          <p className="steinhart-calculator__formula">
+          <p className="ohms-law-calculator__formula">
             1/T = 1/T₀ + (1/B) · ln(R/R₀)
           </p>
         )}
         {model === 'steinhart-hart' && (
-          <p className="steinhart-calculator__formula">
+          <p className="ohms-law-calculator__formula">
             1/T = A + B·ln(R) + C·(ln(R))³
           </p>
         )}
@@ -1037,6 +1019,30 @@ export default function SteinhartHartCalculator({ onBackToHome }) {
           </p>
         )}
       </PageSection>
+    </>
+  );
+}
+
+export default function SteinhartHartCalculator({ onBackToHome }) {
+  const { language } = useLanguage();
+  const t = translations[language] || translations.en;
+
+  return (
+    <PageContainer
+      className="steinhart-calculator"
+      version={versions.steinhartHartCalculator}
+    >
+      <PageHeader
+        onBackToHome={onBackToHome}
+        title={
+          <>
+            <FaThermometerHalf /> {t.ntcTitle}
+          </>
+        }
+        description={t.ntcSubtitle}
+        languageSelectorVariant="calculator-steinhart"
+      />
+      <SteinhartHartCalculatorPanel t={t} />
     </PageContainer>
   );
 }
