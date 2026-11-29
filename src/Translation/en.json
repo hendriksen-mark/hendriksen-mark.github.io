@@ -5,7 +5,7 @@
     "gameScheduleDescription": "Create and manage schedules for your tournaments and games",
     "threadCalculatorTitle": "Thread Calculator",
     "threadCalculatorDescription": "Calculate metric or imperial internal and external threads",
-    "ohmsLawCalculatorTitle": "Ohm's Law Calculator",
+    "ohmsLawCalculatorTitle": "Ohm's Law Calculators",
     "ohmsLawCalculatorDescription": "Ohm's law, voltage divider, LED resistor, voltage regulator, and NTC calculators",
     "ohmsLawInstructions": "Enter any two known values. All values must be positive.",
     "ohmsLawHeaderDescription": "Enter any two known values to calculate voltage, current, resistance, and power.",
