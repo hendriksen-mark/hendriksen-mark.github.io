@@ -169,7 +169,7 @@
     "ntcPreset10kSH": "10 kΩ Steinhart-Hart (EPCOS B57560G)",
     "recalculations": "Neuberechnungen",
     "ntcTableTempC": "Temperatur (°C)",
-    "ohmsLawCalculatorTitle": "Ohmsches-Gesetz-Rechner",
+    "ohmsLawCalculatorTitle": "Rechner zum Ohmschen Gesetz",
     "ohmsLawCalculatorDescription": "Ohmsches Gesetz, Spannungsteiler, LED-Widerstand, Spannungsregler und NTC-Rechner",
     "ohmsLawInstructions": "Geben Sie zwei bekannte Werte ein. Alle Werte müssen positiv sein.",
     "ohmsLawHeaderDescription": "Geben Sie zwei bekannte Werte ein, um Spannung, Strom, Widerstand und Leistung zu berechnen.",
