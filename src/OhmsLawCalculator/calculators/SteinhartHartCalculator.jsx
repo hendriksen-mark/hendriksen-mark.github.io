@@ -479,7 +479,7 @@ export function SteinhartHartCalculatorPanel({ t }) {
 
   // ── Render ─────────────────────────────────────────────────────────────────
   return (
-    <>
+    <div className="steinhart-calculator">
       {/* NTC Configuration */}
       <PageSection title={t.ntcConfiguration}>
         <div className="steinhart-calculator__inputs">
@@ -1019,7 +1019,7 @@ export function SteinhartHartCalculatorPanel({ t }) {
           </p>
         )}
       </PageSection>
-    </>
+    </div>
   );
 }
 

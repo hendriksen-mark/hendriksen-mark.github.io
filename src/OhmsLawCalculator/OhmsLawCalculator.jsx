@@ -28,32 +28,37 @@ function OhmsLawCalculator({ onBackToHome }) {
       title: t.ohmsLawTabTitle,
       description: t.ohmsLawHeaderDescription,
       icon: FaBolt,
+      version: versions.ohmsLawCalculator,
     },
     'divider': {
       title: t.voltageDividerCalculatorTitle,
       description: t.dividerHeaderDescription,
       icon: FaDivide,
+      version: versions.voltageDividerCalculator,
     },
     'led': {
       title: t.ledResistorCalculatorTitle,
       description: t.ledHeaderDescription,
       icon: FaLightbulb,
+      version: versions.ledResistorCalculator,
     },
     'voltage-regulator': {
       title: t.voltageRegulatorTabTitle,
       description: t.voltageRegulatorHeaderDescription,
       icon: FaMicrochip,
+      version: versions.voltageRegulatorCalculator,
     },
     'steinhart-hart': {
       title: t.ntcTabTitle,
       description: t.ntcHeaderDescription,
       icon: FaThermometerHalf,
+      version: versions.steinhartHartCalculator,
     },
   }[activeCalculator];
   const ActiveHeaderIcon = activeHeader.icon;
 
   return (
-    <PageContainer className="ohms-law-calculator" version={versions.ohmsLawCalculator}>
+    <PageContainer className="ohms-law-calculator" version={activeHeader.version}>
       <PageHeader
         onBackToHome={onBackToHome}
         title={<><ActiveHeaderIcon /> {activeHeader.title}</>}
@@ -61,7 +66,11 @@ function OhmsLawCalculator({ onBackToHome }) {
       />
 
       <PageSection className="ohms-law-calculator__tabs-section">
-        <div className="ohms-law-calculator__tabs" role="tablist">
+        <div
+          className="ohms-law-calculator__tabs"
+          role="tablist"
+          style={{ '--tab-count': 5 }}
+        >
           <button
             type="button"
             role="tab"

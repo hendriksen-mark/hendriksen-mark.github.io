@@ -716,7 +716,7 @@ function ResistorCalculator({ onBackToHome }) {
   return (
     <PageContainer
       className="resistor-calculator"
-      version={versions.resistorCalculator}
+      version={versions.voltageRegulatorCalculator}
     >
       <PageHeader
         onBackToHome={onBackToHome}

@@ -6,9 +6,11 @@
   }
 
   &__tabs {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(var(--tab-count, 5), minmax(0, 1fr));
     gap: 0.5rem;
-    width: fit-content;
+    width: 100%;
+    max-width: 920px;
   }
 
   &__tab {
@@ -38,10 +40,15 @@
     }
   }
 
+  @media (max-width: 900px) {
+    &__tabs {
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+  }
+
   @media (max-width: 600px) {
     &__tabs {
-      width: 100%;
-      flex-wrap: wrap;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
     }
 
     &__tab {
