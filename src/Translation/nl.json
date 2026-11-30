@@ -91,6 +91,8 @@
     "piServerWoonkamerDescription": "De Raspberry Pi server voor de woonkamer",
     "piServerSlaapkamerTitle": "Pi Server Slaapkamer",
     "piServerSlaapkamerDescription": "De Raspberry Pi server voor de slaapkamer",
+    "komodoTitle": "Komodo",
+    "komodoDescription": "Beheer en configureer Docker containers met Komodo",
     "clickToOpen": "Klik om te openen",
     "backToHome": "Terug naar home",
     "scheduleMode": "Schema modus:",
