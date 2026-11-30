@@ -283,5 +283,7 @@
     "ntcFitErrorNeedThree": "Enter all 3 temperature and resistance values (resistance > 0).",
     "ntcFitErrorSingular": "Measurements are too similar to solve (singular matrix).",
     "weblateTitle": "Weblate",
-    "weblateDescription": "A platform for software translation"
+    "weblateDescription": "A platform for software translation",
+    "komodoTitle": "Komodo",
+    "komodoDescription": "Manage and configure Docker containers with Komodo"
 }
