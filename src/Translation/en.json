@@ -285,5 +285,7 @@
     "weblateTitle": "Weblate",
     "weblateDescription": "A platform for software translation",
     "komodoTitle": "Komodo",
-    "komodoDescription": "Manage and configure Docker containers with Komodo"
+    "komodoDescription": "Manage and configure Docker containers with Komodo",
+    "openlinkhubTitle": "OpenLinkHub",
+    "openlinkhubDescription": "Open-source solution for managing iCUE"
 }
