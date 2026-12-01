@@ -93,6 +93,8 @@
     "piServerSlaapkamerDescription": "De Raspberry Pi server voor de slaapkamer",
     "komodoTitle": "Komodo",
     "komodoDescription": "Beheer en configureer Docker containers met Komodo",
+    "openlinkhubTitle": "OpenLinkHub",
+    "openlinkhubDescription": "Open source oplossing voor het beheren van iCUE",
     "clickToOpen": "Klik om te openen",
     "backToHome": "Terug naar home",
     "scheduleMode": "Schema modus:",

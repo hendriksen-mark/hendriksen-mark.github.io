@@ -20,6 +20,7 @@ import { PiMonitorDuotone, PiSpeedometerFill } from '@markhhh/react-icons/pi';
 import { IoIosSpeedometer } from '@markhhh/react-icons/io';
 import { ShDiyhueDark, ShSureFinanceDark, ShKomodo } from '@markhhh/react-icons/sh';
 import { RiOmega } from '@markhhh/react-icons/ri';
+import { FaMicrochip } from '@markhhh/react-icons/fa6';
 
 /**
  * Single source of truth for all home-page function cards.
@@ -182,6 +183,13 @@ export const FUNCTION_CARDS = [
     titleKey: 'komodoTitle',
     descriptionKey: 'komodoDescription',
     url: 'http://192.168.1.2:8285',
+  },
+  {
+    id: 'openlinkhub',
+    icon: <FaMicrochip />,
+    titleKey: 'openlinkhubTitle',
+    descriptionKey: 'openlinkhubDescription',
+    url: 'http://192.168.1.2:27003',
   },
   // ── Placeholder ──────────────────────────────────────────────────────────────
   {

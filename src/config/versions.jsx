@@ -1,6 +1,6 @@
 // Bump the entry of a tool whenever you change that tool.
 export const versions = {
-  home: '1.0.5',
+  home: '1.0.6',
   gameSchedule: '1.0.1',
   ohmsLawCalculator: '1.0.1',
   voltageDividerCalculator: '1.0.1',
