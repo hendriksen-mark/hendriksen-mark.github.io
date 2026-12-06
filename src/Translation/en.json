@@ -287,5 +287,7 @@
     "komodoTitle": "Komodo",
     "komodoDescription": "Manage and configure Docker containers with Komodo",
     "openlinkhubTitle": "OpenLinkHub",
-    "openlinkhubDescription": "Open-source solution for managing iCUE"
+    "openlinkhubDescription": "Open-source solution for managing iCUE",
+    "coolerControlTitle": "CoolerControl",
+    "coolerControlDescription": "Manage and configure your fans with CoolerControl"
 }
