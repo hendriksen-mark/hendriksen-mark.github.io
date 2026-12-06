@@ -18,7 +18,7 @@ import {
 import { GiHexagonalNut } from '@markhhh/react-icons/gi';
 import { PiMonitorDuotone, PiSpeedometerFill } from '@markhhh/react-icons/pi';
 import { IoIosSpeedometer } from '@markhhh/react-icons/io';
-import { ShDiyhueDark, ShSureFinanceDark, ShKomodo } from '@markhhh/react-icons/sh';
+import { ShDiyhueDark, ShSureFinanceDark, ShKomodo, ShCoolerControl } from '@markhhh/react-icons/sh';
 import { RiOmega } from '@markhhh/react-icons/ri';
 import { FaMicrochip } from '@markhhh/react-icons/fa6';
 
@@ -190,6 +190,13 @@ export const FUNCTION_CARDS = [
     titleKey: 'openlinkhubTitle',
     descriptionKey: 'openlinkhubDescription',
     url: 'http://192.168.1.2:27003',
+  },
+  {
+    id: 'cooler-control',
+    icon: <ShCoolerControl />,
+    titleKey: 'coolerControlTitle',
+    descriptionKey: 'coolerControlDescription',
+    url: 'http://192.168.1.2:11987',
   },
   // ── Placeholder ──────────────────────────────────────────────────────────────
   {

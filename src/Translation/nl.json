@@ -95,6 +95,8 @@
     "komodoDescription": "Beheer en configureer Docker containers met Komodo",
     "openlinkhubTitle": "OpenLinkHub",
     "openlinkhubDescription": "Open source oplossing voor het beheren van iCUE",
+    "coolerControlTitle": "CoolerControl",
+    "coolerControlDescription": "Beheer en configureer je fans met CoolerControl",
     "clickToOpen": "Klik om te openen",
     "backToHome": "Terug naar home",
     "scheduleMode": "Schema modus:",
