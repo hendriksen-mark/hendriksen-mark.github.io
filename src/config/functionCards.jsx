@@ -182,7 +182,7 @@ export const FUNCTION_CARDS = [
     icon: <ShKomodo />,
     titleKey: 'komodoTitle',
     descriptionKey: 'komodoDescription',
-    url: 'http://192.168.1.2:8285',
+    url: 'https://192.168.1.2:8285',
   },
   {
     id: 'openlinkhub',
