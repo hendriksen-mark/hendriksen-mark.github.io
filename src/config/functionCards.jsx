@@ -16,9 +16,8 @@ import {
   SiWeblate,
 } from '@markhhh/react-icons/si';
 import { GiHexagonalNut } from '@markhhh/react-icons/gi';
-import { PiMonitorDuotone, PiSpeedometerFill } from '@markhhh/react-icons/pi';
-import { IoIosSpeedometer } from '@markhhh/react-icons/io';
-import { ShDiyhueDark, ShSureFinanceDark, ShKomodo, ShCoolerControl } from '@markhhh/react-icons/sh';
+import { PiMonitorDuotone } from '@markhhh/react-icons/pi';
+import { ShDiyhueDark, ShSureFinanceDark, ShKomodo, ShCoolerControl, ShLibrespeedDark, ShSpeedtestTrackerDark } from '@markhhh/react-icons/sh';
 import { RiOmega } from '@markhhh/react-icons/ri';
 import { FaMicrochip } from '@markhhh/react-icons/fa6';
 
@@ -109,14 +108,14 @@ export const FUNCTION_CARDS = [
   },
   {
     id: 'speedtest-local',
-    icon: <IoIosSpeedometer />,
+    icon: <ShLibrespeedDark />,
     titleKey: 'speedtestlocalTitle',
     descriptionKey: 'speedtestlocalDescription',
     url: 'https://hendriksen-mark.webredirect.org:88',
   },
   {
     id: 'speedtest',
-    icon: <PiSpeedometerFill />,
+    icon: <ShSpeedtestTrackerDark />,
     titleKey: 'speedtestTitle',
     descriptionKey: 'speedtestDescription',
     url: 'https://hendriksen-mark.webredirect.org:89',
